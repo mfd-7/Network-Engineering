@@ -1,0 +1,6 @@
+*recovery-codes*
+*.key
+*.pem
+.env
+.DS_Store
+Thumbs.db
